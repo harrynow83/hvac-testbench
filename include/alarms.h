@@ -1,0 +1,13 @@
+#pragma once
+
+enum AlarmCode
+{
+    ALARM_NONE,
+    ALARM_NO_FLOW,
+    ALARM_HP,
+    ALARM_LP,
+    ALARM_FREEZE,
+    ALARM_NO_CURRENT,
+    ALARM_CONTACTOR_FAIL,
+    ALARM_OVERLOAD
+};

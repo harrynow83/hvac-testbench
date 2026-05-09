@@ -1,0 +1,10 @@
+#pragma once
+
+#define WIFI_SSID      "HVACBench"
+#define WIFI_PASSWORD  "12345678"
+
+#define SERIAL_BAUDRATE 115200
+
+#define HEARTBEAT_INTERVAL 1000
+
+#define WEB_SERVER_PORT 80

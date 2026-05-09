@@ -1,0 +1,19 @@
+#pragma once
+
+enum FaultCode
+{
+    FAULT_NONE,
+
+    FAULT_NO_FLOW,
+    FAULT_HP_TRIP,
+    FAULT_LP_TRIP,
+
+    FAULT_NO_CURRENT,
+    FAULT_CONTACTOR_FAIL,
+
+    FAULT_RELAY_STUCK,
+    FAULT_OVERLOAD,
+
+    FAULT_SENSOR_OPEN,
+    FAULT_SENSOR_SHORT
+};
